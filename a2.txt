@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 this is content added by feature2
+=======
+this is content added by master
+>>>>>>> master

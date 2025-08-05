@@ -1,0 +1,5 @@
+<<<<<<< HEAD
+this is content added by master
+=======
+thi s is content of a3.txt
+>>>>>>> feature1
